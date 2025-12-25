@@ -1,9 +1,27 @@
-📊 MBA Tech Data Analysis & Dashboard Project
-📌 Project Overview
+📊 MBA Tech Data Analysis & Predictive Analytics Project
 
-This project focuses on end-to-end data analysis and visualization of MBA Tech marketing, application, and enrollment data. The goal is to transform raw, scattered datasets into meaningful insights that support data-driven decision-making, improve ROI, reduce CPI, and optimize the conversion funnel.
+End-to-end data analytics project transforming raw MBA Tech datasets into actionable insights using EDA, dashboards, funnel analysis, and machine learning.
 
-The project involves data cleaning, exploratory data analysis (EDA), dashboard creation, funnel analysis, and predictive modeling, using real-world-style datasets related to marketing campaigns, leads, applications, tests, and enrollments.
+🚀 Project Overview
+
+This project focuses on analyzing MBA Tech marketing, application, test, and enrollment data to uncover insights that improve ROI, CPI, and conversion efficiency.
+The workflow covers the complete data lifecycle — from raw data cleaning → analysis → dashboarding → predictive modeling.
+
+The final output includes interactive Power BI dashboards and a machine learning–based lead prediction model to support data-driven decision-making.
+
+🎯 Key Objectives
+
+📈 Measure Return on Investment (ROI)
+
+💰 Analyze Cost Per Interaction (CPI)
+
+🔄 Study the end-to-end conversion funnel
+
+📊 Compare performance across platforms
+
+🔍 Identify bottlenecks in enrollment flow
+
+🤖 Predict leads before campaign launch
 
 👥 Team Members
 
@@ -15,117 +33,83 @@ Arpita
 
 Roshan Paul
 
-🎯 Objectives
-
-The core objectives across all datasets are:
-
-📈 ROI (Return on Investment) Analysis
-
-💰 CPI (Cost per Interaction) Evaluation
-
-🔄 Conversion Funnel Analysis
-
-📊 Campaign and platform performance comparison
-
-🔍 Identification of growth opportunities
-
-🤖 Predictive lead generation modeling
-
 🧠 Project Workflow
-1. Data Understanding
+Data Understanding
+      ↓
+Data Cleaning & Preprocessing
+      ↓
+Dataset Merging
+      ↓
+Exploratory Data Analysis (EDA)
+      ↓
+Dashboard Creation (Power BI)
+      ↓
+Funnel Analysis
+      ↓
+Predictive Modeling
+      ↓
+Insights & Recommendations
 
-Studied structure, schema, and purpose of each dataset
-
-Identified key identifiers such as:
-
-ad_id
-
-campaign_id
-
-candidate_id
-
-email
-
-2. Data Cleaning & Processing
-
-Removed duplicate and irrelevant rows
-
-Dropped columns with excessive missing values
-
-Standardized:
-
-Dates
-
-States
-
-Lead stages
-
-Email & phone formats
-
-Handled missing values
-
-Renamed columns for consistency
-
-3. Data Integration
-
-Merged multiple datasets:
-
-Leads
-
-Campaigns
-
-Applications
-
-Tests
-
-Tokens
-
-into a unified analytical structure for dashboarding and funnel analysis.
-
-📂 Datasets Used
-1️⃣ Performance Marketing Leads Dataset
+🗂️ Datasets Used
+1️⃣ Performance Marketing Leads
 
 Raw: 20,065 rows × 44 columns
 
-After cleaning: 2,123 rows × 13 columns
-
-Focus: campaign performance, demographics, lead generation
-
-2️⃣ Campaign Dataset
-
-6,178 records (Facebook, LinkedIn, Google Ads)
-
-Time range: Sep 2024 – Jan 2025
+Cleaned: 2,123 rows × 13 columns
 
 Focus:
 
-Spend efficiency
+Campaign performance
 
-Platform performance
+Demographics
+
+Lead distribution
+
+CPI trends
+
+2️⃣ Campaign Dataset
+
+6,178 campaign records
+
+Platforms:
+
+Facebook
+
+LinkedIn
+
+Google Ads
+
+Period: Sep 2024 – Jan 2025
+
+Insights:
+
+Spend efficiency
 
 Weekly & monthly trends
 
+Platform-wise performance
+
 3️⃣ Application Dataset
 
-Raw: 216 rows × 56 columns
+Raw: 216 × 56
 
-Final: 87 rows × 12 columns
+Final: 87 × 12
 
-Tracks:
+Used to analyze:
 
 Applications
 
 Payments
 
-Token status
+State-wise trends
 
-State-wise and monthly trends
+Monthly behavior
 
 4️⃣ Test Dataset
 
-Raw: 177 rows × 47 columns
+Raw: 177 × 47
 
-Final: 85 rows × 9 columns
+Final: 85 × 9
 
 Standardized:
 
@@ -139,30 +123,26 @@ Token status
 
 5️⃣ Token Dataset
 
-Tracks:
+Used to track:
 
 Enrollment status
 
 Agent performance
 
-Conversion funnel
+Funnel movement
 
-Monthly trends
+Monthly conversion trends
 
-📊 Dashboards Built (Power BI)
+📊 Dashboards Created (Power BI)
 🔹 Performance Marketing Dashboard
 
-Total leads
+Total leads generated
 
-Unique campaigns
-
-Cities reached
+Unique campaigns & cities
 
 Platform-wise lead distribution
 
-CPI trends
-
-Monthly lead generation
+CPI trend over time
 
 🔹 Campaign Overview Dashboard
 
@@ -172,11 +152,9 @@ Total leads
 
 Average CPC
 
-Weekly performance trends
+Weekly & monthly performance
 
-Platform effectiveness
-
-Creative-level performance
+Creative-level effectiveness
 
 🔹 Application Dashboard
 
@@ -188,49 +166,47 @@ Token status
 
 State-wise distribution
 
-Monthly trends
+Monthly application trends
 
 🔹 Test Performance Dashboard
 
-Average score
+Average & top scores
 
-Top scorers
+Duplicate test attempts
 
-Duplicate attempts
-
-Candidate-wise performance
+Candidate performance insights
 
 🔹 Token & Enrollment Dashboard
 
-Enrolled vs non-enrolled
+Enrollment count
 
 Enrollment rate
 
 Agent-wise performance
 
-Conversion funnel
+Funnel conversion stages
 
-Monthly enrollment trends
+Monthly trends
 
-🔹 Main MBA Dashboard
+🔹 Master MBA Dashboard
 
-Provides a consolidated view of:
+A unified dashboard showing:
 
-Total spend
+💰 Total spend
 
-Total leads
+👥 Total leads
 
-Average CPI
+📉 Average CPI
 
-ROI
+📈 ROI
 
-Platform contribution
+🎯 Platform effectiveness
 
-Conversion funnel
+🔄 Conversion funnel
 
 🔄 Conversion Funnel Analysis
 
-Typical funnel stages analyzed:
+Funnel Stages:
 
 Leads Generated
 
@@ -242,14 +218,17 @@ Applications Submitted
 
 Enrollments
 
-📉 Key Observation:
+📉 Key Observation
 
-Strong performance from Tokens → Applications
+Strong performance in:
 
-Weakest stage: Tests → Applications
+Tokens → Applications
+
+Weakest stage:
+
+Tests → Applications
 
 Overall funnel efficiency ≈ 41.5%
-
 
 📌 Key Insights
 
@@ -259,7 +238,7 @@ Overall funnel efficiency ≈ 41.5%
 
 📊 ROI: 0.40
 
-📉 CPI shows month-on-month improvement
+📉 CPI improves month-over-month
 
 📣 Facebook contributes:
 
@@ -267,57 +246,66 @@ Overall funnel efficiency ≈ 41.5%
 
 ~89% of total leads
 
-LinkedIn contributes ~9%
+LinkedIn ≈ 9%
 
-Google Ads contribution is minimal
+Google Ads → negligible contribution
 
-Funnel drop-off is highest at Tests → Applications
+Major funnel drop occurs at Tests → Applications
 
 ✅ Recommendations
 
-Invest more in high-ROI & referral channels
+Invest more in high-ROI and referral channels
 
-Improve audience segmentation to reduce CPI
+Reduce CPI using better audience segmentation
 
-Strengthen engagement between registration → session stage
-(reminders, onboarding content)
+Improve engagement between registration → session
 
-Improve ad creativity and targeting strategy
+Optimize ad creatives & targeting strategies
 
-Expand predictive modeling for smarter campaign planning
+Expand predictive modeling for campaign planning
 
-🛠 Tools & Technologies
+🧰 Tools & Technologies
 
-Python (Pandas, NumPy, Scikit-learn)
+Python
+
+Pandas
+
+NumPy
+
+Scikit-learn
 
 Power BI
 
-Data Cleaning & EDA
+Data Cleaning & Feature Engineering
 
-Random Forest Regression
+Exploratory Data Analysis (EDA)
 
-Data Visualization
+Machine Learning (Random Forest)
 
-Dashboard Design
+Dashboard Design & Storytelling
 
-📌 Key Takeaways
+📈 Key Learnings
 
-Clear KPI-driven evaluation improves decision-making
+Data cleaning is critical for meaningful insights
 
-Funnel analysis highlights optimization opportunities
+Funnel analysis highlights hidden drop-offs
 
-Predictive modeling enables smarter budget planning
+Visualization improves decision clarity
 
-Integrated dashboards offer a single source of truth
+Predictive models enable proactive marketing
 
-📎 Future Enhancements
+Integrated dashboards act as a single source of truth
 
-Deploy prediction model as a web app
+🔮 Future Enhancements
 
-Add real-time campaign monitoring
+Deploy model as a web app (Streamlit / Flask)
 
-Automate ETL pipelines
+Real-time campaign monitoring
 
-Introduce A/B testing insights
+Automated ETL pipelines
 
-Add churn & lifetime value modeling
+A/B testing integration
+
+Customer lifetime value (CLV) prediction
+
+Churn prediction model
